@@ -1,1 +1,0 @@
-Python api for RouterBoard devices produced by MikroTik
