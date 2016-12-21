@@ -4,7 +4,7 @@
 `import routeros_api`
 `import collections`
 
-`connection = routeros_api.RouterOsApiPool('api.megabit.mx', username='admin', password='Frecuencia@5.8')`
+`connection = routeros_api.RouterOsApiPool('IP', username='admin', password='')`
 `api = connection.get_api()`
 
 ## Get Lists Queues
