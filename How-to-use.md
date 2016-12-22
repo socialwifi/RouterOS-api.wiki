@@ -2,15 +2,63 @@
 `#! /usr/bin/python`
 
 `import routeros_api`
-`import collections`
 
 `connection = routeros_api.RouterOsApiPool('IP', username='admin', password='')`
 `api = connection.get_api()`
 
-## Get Lists Queues
+## Command
+`list = api.get_resource('/command') `
 
-`list_queues = api.get_resource('/queue/simple', structure=collections.defaultdict(routeros_api.api_structure.StringField, disabled=routeros_api.api_structure.BooleanField())) `
+### Example
+`list_queues = api.get_resource('/queue/simple') `
 
-`print (list_queues.get())`
+### show all elements
+`list_queues.get()`
 
-`raw_input()`
+## add rules
+
+`list.add(atrribute="vale", atribute_n="value")`
+
+**NOTE**: Atributes with "-", like max-limit use underscore "_" max_limit
+
+### Example:
+`list_queues.add(name="001", max_limit="512k/4M", target="192.168.10.1/32")`
+
+## Update Values
+`list.set(id, attributes)`
+
+### Example:
+
+`list_queues.set(id="*2", name="jhon")`
+
+## get element:
+
+`list.get(attribute=value)`
+### Example:
+`list_queues.get(name="jhon")`
+
+## remove element:
+
+`list.remove(id)`
+
+### Example:
+`list_queues.remove(id="*2")`
+
+
+
+## Close conection:
+
+`connection.disconect()`
+
+
+### Other Example:
+
+`list_address =  api.get_resource('/ip/firewall/address-list')`
+
+`list_address.add(address="192.168.0.1",comment="P1",list="10M")`
+
+`list_address.get(comment="P1")`
+
+`list_address.remove(id="*7")`
+
+
