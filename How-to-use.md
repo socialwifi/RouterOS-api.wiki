@@ -12,10 +12,10 @@
 ### Example
 `list_queues = api.get_resource('/queue/simple') `
 
-### show all elements
+### Show all elements
 `list_queues.get()`
 
-## add rules
+## Add rules
 
 `list.add(atrribute="vale", atribute_n="value")`
 
@@ -31,13 +31,13 @@
 
 `list_queues.set(id="*2", name="jhon")`
 
-## get element:
+## Get element:
 
 `list.get(attribute=value)`
 ### Example:
 `list_queues.get(name="jhon")`
 
-## remove element:
+## Remove element:
 
 `list.remove(id)`
 
