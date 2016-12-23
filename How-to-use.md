@@ -17,7 +17,7 @@
 
 ## Add rules
 
-`list.add(atrribute="vale", atribute_n="value")`
+`list.add(attribute="vale", attribute_n="value")`
 
 **NOTE**: Atributes with "-", like max-limit use underscore "_" max_limit
 
@@ -48,7 +48,7 @@
 
 ## Close conection:
 
-`connection.disconect()`
+`connection.disconnect()`
 
 
 ### Other Example:
