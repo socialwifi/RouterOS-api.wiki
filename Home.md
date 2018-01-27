@@ -1,6 +1,6 @@
 ## Welcome to RouterOs Api
 
-![RouterOs Api](http://fotowisp.net/img/2016/10/19/routeros-api-logo.png)
+![RouterOs Api](https://static.socialwifi.com/cloud/1/images/logo.svg)
 
 
 Python API to RouterBoard devices produced by MikroTik.
