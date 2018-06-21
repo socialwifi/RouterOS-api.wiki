@@ -6,7 +6,11 @@
 `connection = routeros_api.RouterOsApiPool('IP', username='admin', password='')`
 `api = connection.get_api()`
 
-## Command
+## Execute Commands Example:
+`api.get_binary_resource('/').call('tool/fetch',{ 'url': "https://dummy.url" })`
+
+
+## Fetch List/Resource
 `list = api.get_resource('/command') `
 
 ### Example
