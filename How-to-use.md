@@ -1,10 +1,12 @@
 ## Connection
-`#! /usr/bin/python`
+```
+#! /usr/bin/python`
 
-`import routeros_api`
+import routeros_api
 
-`connection = routeros_api.RouterOsApiPool('IP', username='admin', password='')`
-`api = connection.get_api()`
+connection = routeros_api.RouterOsApiPool('IP', username='admin', password='')
+api = connection.get_api()
+```
 
 ## Execute Commands Example:
 `api.get_binary_resource('/').call('tool/fetch',{ 'url': "https://dummy.url" })`
